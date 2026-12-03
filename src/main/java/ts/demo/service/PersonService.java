@@ -13,8 +13,8 @@ public class PersonService{
     @PostConstruct
     public void init(){
         people = new ArrayList<>();
-        people.add(new Person("Joanna","Nowak"));
-        people.add(new Person("Bartlomiej","Kowalski"));
+        people.add(new Person("Anna","Nowak"));
+        people.add(new Person("Ryszard","Kowalski"));
     }
 
     public List<Person> getPeople(){
