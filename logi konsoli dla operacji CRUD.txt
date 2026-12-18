@@ -1,0 +1,630 @@
+PS C:\Users\st55807\Desktop\demo> curl.exe -X POST "http://localhost:55807/api/locations" -H "Content-Type: application/json" -d '{\"city\":\"Szczecin\",\"country\":\"Polska\",\"latitude\":53.4285,\"longitude\":14.5528}'
+{
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations/33"
+    },
+    "location" : {
+      "href" : "http://localhost:55807/api/locations/33"
+    },
+    "measurements" : {
+      "href" : "http://localhost:55807/api/locations/33/measurements"
+    }
+  },
+  "city" : "Szczecin",
+  "country" : "Polska",
+  "latitude" : 53.4285,
+  "longitude" : 14.5528
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"
+{
+  "_embedded" : {
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "Polska",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 3,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe -X POST "http://localhost:55807/api/locations" -H "Content-Type: application/json" -d '{\"city\":\"Gdańsk\",\"country\":\"Polska\",\"latitude\":54.3520,\"longitude\":18.6466}'
+{
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations/34"
+    },
+    "location" : {
+      "href" : "http://localhost:55807/api/locations/34"
+    },
+    "measurements" : {
+      "href" : "http://localhost:55807/api/locations/34/measurements"
+    }
+  },
+  "city" : "Gdańsk",
+  "country" : "Polska",
+  "latitude" : 54.352,
+  "longitude" : 18.6466
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"              
+{                                                                                              
+  "_embedded" : {           
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "Polska",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/34/measurements"
+        }
+      },
+      "city" : "Gdańsk",
+      "country" : "Polska",
+      "latitude" : 54.352,
+      "longitude" : 18.6466
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 4,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe -X PUT "http://localhost:55807/api/locations/33" -H "Content-Type: application/json" -d '{\"city\":\"Wrocław\",\"country\":\"Polska\",\"latitude\":51.1079,\"longitude\":11.0385}'
+{
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations/33"
+    },
+    "location" : {
+      "href" : "http://localhost:55807/api/locations/33"
+    },
+    "measurements" : {
+      "href" : "http://localhost:55807/api/locations/33/measurements"
+    }
+  },
+  "city" : "Wrocław",
+  "country" : "Polska",
+  "latitude" : 51.1079,
+  "longitude" : 11.0385
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"              
+{                                                                                              
+  "_embedded" : {              
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Wrocław",
+      "country" : "Polska",
+      "latitude" : 51.1079,
+      "longitude" : 11.0385
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/34/measurements"
+        }
+      },
+      "city" : "Gdańsk",
+      "country" : "Polska",
+      "latitude" : 54.352,
+      "longitude" : 18.6466
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 4,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe -X POST "http://localhost:55807/api/locations" -H "Content-Type: application/json" -d '{\"city\":\"Szczecin\",\"country\":\"Polska\",\"latitude\":53.4285,\"longitude\":14.5528}' 
+{
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations/35"
+    },
+    "location" : {
+      "href" : "http://localhost:55807/api/locations/35"
+    },
+    "measurements" : {
+      "href" : "http://localhost:55807/api/locations/35/measurements"
+    }
+  },
+  "city" : "Szczecin",
+  "country" : "Polska",
+  "latitude" : 53.4285,
+  "longitude" : 14.5528
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"              
+{                                                                                              
+  "_embedded" : {             
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Wrocław",
+      "country" : "Polska",
+      "latitude" : 51.1079,
+      "longitude" : 11.0385
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/34/measurements"
+        }
+      },
+      "city" : "Gdańsk",
+      "country" : "Polska",
+      "latitude" : 54.352,
+      "longitude" : 18.6466
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/35"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/35"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/35/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "Polska",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 5,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe -X DELETE "http://localhost:55807/api/locations/3"  
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"              
+{                             
+  "_embedded" : {
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Wrocław",
+      "country" : "Polska",
+      "latitude" : 51.1079,
+      "longitude" : 11.0385
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/34/measurements"
+        }
+      },
+      "city" : "Gdańsk",
+      "country" : "Polska",
+      "latitude" : 54.352,
+      "longitude" : 18.6466
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/35"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/35"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/35/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "Polska",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 5,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe -X DELETE "http://localhost:55807/api/locations/35"
+{
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations/35"
+    },
+    "location" : {
+      "href" : "http://localhost:55807/api/locations/35"
+    },
+    "measurements" : {
+      "href" : "http://localhost:55807/api/locations/35/measurements"
+    }
+  },
+  "city" : "Szczecin",
+  "country" : "Polska",
+  "latitude" : 53.4285,
+  "longitude" : 14.5528
+}
+PS C:\Users\st55807\Desktop\demo> curl.exe "http://localhost:55807/api/locations"             
+{
+  "_embedded" : {
+    "locations" : [ {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/1"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/1/measurements"
+        }
+      },
+      "city" : "Szczecin",
+      "country" : "PL",
+      "latitude" : 53.4285,
+      "longitude" : 14.5528
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/2"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/2/measurements"
+        }
+      },
+      "city" : "Warszawa",
+      "country" : "PL",
+      "latitude" : 52.2297,
+      "longitude" : 21.0122
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/33"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/33/measurements"
+        }
+      },
+      "city" : "Wrocław",
+      "country" : "Polska",
+      "latitude" : 51.1079,
+      "longitude" : 11.0385
+    }, {
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "location" : {
+          "href" : "http://localhost:55807/api/locations/34"
+        },
+        "measurements" : {
+          "href" : "http://localhost:55807/api/locations/34/measurements"
+        }
+      },
+      "city" : "Gdańsk",
+      "country" : "Polska",
+      "latitude" : 54.352,
+      "longitude" : 18.6466
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:55807/api/locations?page=0&size=20"
+    },
+    "profile" : {
+      "href" : "http://localhost:55807/api/profile/locations"
+    },
+    "search" : {
+      "href" : "http://localhost:55807/api/locations/search"
+    }
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalElements" : 4,
+    "totalPages" : 1
+  }
+}
+PS C:\Users\st55807\Desktop\demo> 
